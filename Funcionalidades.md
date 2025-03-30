@@ -1,0 +1,22 @@
+| Código  | Encargado         | Funcionalidad           | Descripción |
+|---------|------------------|------------------------|-------------|
+| FU-001  | Daniel Sierra    | Title & description   | Configurar el título y la descripción del sitio para que reflejen su propósito y audiencia objetivo. Un buen título mejora la identidad del sitio y la descripción ayuda a los motores de búsqueda a entender su contenido. |
+| FU-002  | Daniel Santamaria | X card                | Personalización de los metadatos estructurados del sitio para optimizar cómo se muestra el contenido cuando se comparte en X. Se incluyen opciones para configurar título, descripción e imagen personalizada, mejorando la visibilidad y el engagement del contenido compartido en esta red social. |
+| FU-003  | Daniel Urrego     | Facebook card         | Permite crear un enlace del blog hacia Facebook predeterminando un título, descripción e imagen. |
+| FU-004  | Juan Castañeda    | Social Account        | Permite conectar perfiles de plataformas como X, Facebook para que los lectores puedan encontrarlos fácilmente. |
+| FU-005  | Daniel Sierra    | Make site Private     | Activar la opción para restringir el acceso al contenido del sitio mediante una contraseña. Solo los usuarios con la clave podrán ver el contenido publicado. Esto es útil para sitios en desarrollo o con acceso exclusivo. |
+| FU-006  | Daniel Santamaria | Navigation            | Agregar a la barra de navegación principal superior de la página las páginas que se deseen tener fácil acceso para el usuario. Esto permite que, al ingresar a la web, el usuario pueda ver las secciones principales y acceder a ellas con un clic. |
+| FU-007  | Daniel Urrego     | Navigation            | Agrega ítems a la barra de navegación secundaria en la parte inferior de la página (bottom bar). Desde acá el visitante puede acceder a otros temas relacionados en el blog. |
+| FU-008  | Juan Castañeda    | Growth Recommendations | Configuración de ayuda para los usuarios a hacer crecer su audiencia mediante recomendaciones estratégicas. |
+| FU-009  | Daniel Sierra    | Create Newsletter     | Generar un boletín dentro de Ghost con un título llamativo y una descripción que invite a los usuarios a suscribirse. Este newsletter permitirá enviar contenido periódico a los suscriptores. |
+| FU-010  | Daniel Santamaria | Mailgun Settings      | Agregar a la configuración de envío de correos las credenciales de Mailgun. Esto con el fin de poder automatizar el envío de correos desde la aplicación. |
+| FU-011  | Daniel Urrego     | Spam Filters         | En configuración, podemos indicarle a la plataforma que descarte los correos pertenecientes a determinados dominios con la finalidad de bloquear cuentas spam. |
+| FU-012  | Juan Castañeda    | Meta Data            | Ayuda a mejorar la visibilidad del contenido en buscadores y redes sociales. |
+| FU-013  | Daniel Sierra    | Create Staff Member  | Añadir un nuevo miembro al equipo con permisos específicos dentro de la plataforma. Se requiere proporcionar un correo válido para que el usuario reciba su invitación y acceda a la plataforma. |
+| FU-014  | Daniel Santamaria | Tags                 | Crear Tags para poder añadir a distintos recursos de la aplicación y poder organizarlos de una mejor forma, ya sean videos, posts u otros. |
+| FU-015  | Daniel Urrego     | Create/Add Members   | Funcionalidad para agregar desde el administrador nuevos miembros al blog para que los mismos puedan comentar los posts. |
+| FU-016  | Juan Castañeda    | Change Password      | Funcionalidad que permite realizar el cambio de contraseña a los usuarios que hacen parte del staff. |
+| FU-017  | Daniel Sierra    | Subscribe to Newsletter | Permitir que los visitantes del sitio se suscriban al boletín ingresando un correo electrónico válido. Esto les permitirá recibir actualizaciones y contenido exclusivo directamente en su bandeja de entrada. |
+| FU-018  | Daniel Santamaria | -                    | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+| FU-019  | Daniel Urrego     | -                    | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+| FU-020  | Juan Castañeda    | -                    | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
