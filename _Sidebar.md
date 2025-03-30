@@ -1,6 +1,6 @@
 ### Información General
-- [Registro de Incidencias](incidencias)
 - [Integrantes](integrantes)
+- [Registro de Incidencias](incidencias)
 - [Funcionalidades](Funcionalidades)
 - [Pruebas Exploratorias]()
 - [Videos]()
