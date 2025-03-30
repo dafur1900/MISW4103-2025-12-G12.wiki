@@ -2,8 +2,8 @@
 
 ***
 
-# [Semana 1]
-> ## **[Pruebas exploratorias]**
+# Semana 1
+> ## **Pruebas exploratorias**
 > > [Funcionalidades detectadas](funcionalidades)
 > > [Listado Bugs](listado_bugs)
 > > [Repositorio videos](repo_videos)
