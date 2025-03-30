@@ -1,3 +1,7 @@
+# Funcionalidades de Ghost
+
+## Funcionalidades y Casos de Prueba
+
 | ID     | Funcionalidad         | Caso Positivo | Caso Negativo |
 |--------|----------------------|---------------|---------------|
 | FU-001 | **Title & Description** | Configurar el Title & Description con un texto medianamente coherente.  
@@ -45,3 +49,5 @@
 | FU-015 | **API Access** | Utilizar la API de Ghost para automatizar publicaciones de contenido.  
 [Ver imagen](https://drive.google.com/file/d/1OPQRSTU12345/view) | Intentar acceder a la API sin credenciales adecuadas.  
 [Ver imagen](https://drive.google.com/file/d/1VWXYZAB12345/view) |
+
+---
