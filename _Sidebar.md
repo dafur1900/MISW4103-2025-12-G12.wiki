@@ -5,7 +5,7 @@
 - [Pruebas Exploratorias]()
 - [Videos](videos)
 - [Defectos](defectos)
-- [GUI](gui)
+- [GUI](GUI)
 - [Dominio](dominio)
 
 
