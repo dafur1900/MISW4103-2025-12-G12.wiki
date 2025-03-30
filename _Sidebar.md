@@ -3,9 +3,9 @@
 - [Registro de Incidencias](incidencias)
 - [Funcionalidades](Funcionalidades)
 - [Pruebas Exploratorias]()
-- [Videos]()
-- [Defectos]()
-- [GUI]()
-- [Dominio]()
+- [Videos](videos)
+- [Defectos](defectos)
+- [GUI](gui)
+- [Dominio](dominio)
 
 
