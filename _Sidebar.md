@@ -4,7 +4,7 @@
 - [Funcionalidades](Funcionalidades)
 - [Pruebas Exploratorias]()
 - [Videos]()
-- [Defcetos]()
+- [Defectos]()
 - [GUI]()
 - [Dominio]()
 
