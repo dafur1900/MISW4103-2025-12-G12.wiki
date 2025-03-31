@@ -1,6 +1,7 @@
 ### Información General
 - [Integrantes](integrantes)
 - [Registro de Incidencias](https://github.com/dafur1900/MISW4103-2025-12-G12/issues)
+> Semana 1
 - [Funcionalidades](Funcionalidades)
 - [Inventario Pruebas Exploratorias](https://docs.google.com/spreadsheets/d/1yfWcc32RvaGvVyRxRlhkbVnKNQ6MIrlm/edit?usp=drive_link&ouid=104233863268530636201&rtpof=true&sd=true)
 - [Videos](videos)
