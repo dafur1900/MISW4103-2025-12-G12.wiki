@@ -17,6 +17,3 @@
 | FU-015  | Daniel Urrego     | Create/Add Members   | Funcionalidad para agregar desde el administrador nuevos miembros al blog para que los mismos puedan comentar los posts. |
 | FU-016  | Juan Castañeda    | Change Password      | Funcionalidad que permite realizar el cambio de contraseña a los usuarios que hacen parte del staff. |
 | FU-017  | Daniel Sierra    | Subscribe to Newsletter | Permitir que los visitantes del sitio se suscriban al boletín ingresando un correo electrónico válido. Esto les permitirá recibir actualizaciones y contenido exclusivo directamente en su bandeja de entrada. |
-| FU-018  | Daniel Santamaria | -                    | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
-| FU-019  | Daniel Urrego     | -                    | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
-| FU-020  | Juan Castañeda    | -                    | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
