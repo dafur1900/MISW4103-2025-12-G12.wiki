@@ -1,4 +1,4 @@
-Código | Defectos
+Código | Funcionalidad
 -- | --
 FU-001 | La funcionalidad permite guardar la configuración del sitio incluso cuando los campos de título y descripción están vacíos, lo que puede afectar la identidad y el posicionamiento del sitio en motores de búsqueda.
 FU-002 | La funcionalidad no permite filtrar desde un comienzo los formatos permitidos de las imágenes antes de cargarlas.
