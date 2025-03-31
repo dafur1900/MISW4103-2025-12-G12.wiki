@@ -17,6 +17,3 @@
 | **FU-015**<br> Create/Add Members | [Crear un miembro con nombre, correo, tags y comentarios](https://drive.google.com/file/d/1FkMHFxbfInL85an_oxkCJScPUHwXKW8x/view?usp=drive_link) | [Crear un miembro con nombre y tags excesivamente largos](https://drive.google.com/file/d/1xAg-RUNJwnh6JcZrsl0AylNOYnkDggSt/view?usp=drive_link) |
 | **FU-016**<br> Change Password | [Cambiar la contraseña a una poco segura ("123")](https://drive.google.com/file/d/1LWNwfAzXfulVOB1zp_pKu7skV0jsqhZE/view?usp=drive_link) | [Intentar cambiar la contraseña dejando los campos vacíos](https://drive.google.com/file/d/1yJb-eplZgkPs-8CET9zTBPn7Bc3luwCw/view?usp=drive_link) |
 | **FU-017**<br> Suscribe to Newsletter | [Suscribirse al newsletter con un correo válido](https://drive.google.com/file/d/1bG7nOowjGou5bC-F_eQkks2dq5U7b1ce/view?usp=drive_link) | [Suscribirse con un correo inválido](https://drive.google.com/file/d/1lujdA7n1Fapj49BkaDiBXi1ePDsl8qop/view?usp=drive_link) |
-| **FU-018**<br> ... | ... | ... |
-| **FU-019**<br> ... | ... | ... |
-| **FU-020**<br> ... | ... | ... |
